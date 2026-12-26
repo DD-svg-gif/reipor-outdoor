@@ -1,0 +1,1746 @@
+[
+  {
+    "asset": "assets/images/catalog-0588.jpeg",
+    "catalog_id": 588,
+    "width": 1594,
+    "height": 1061,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 14,
+        "页内序号": 1,
+        "对象号": 1905,
+        "建议分类": "03_沙发与休闲组合"
+      }
+    ],
+    "sha256": "8f8a535a910b81a368ed621b5dfa4a8d38b08bb6293d94453a43bf2ca2bc7fea"
+  },
+  {
+    "asset": "assets/images/catalog-0589.jpeg",
+    "catalog_id": 589,
+    "width": 1603,
+    "height": 924,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 15,
+        "页内序号": 1,
+        "对象号": 1909,
+        "建议分类": "03_沙发与休闲组合"
+      }
+    ],
+    "sha256": "db8ec49274ed5c7d02e83a1842c79d2f9810598fd357e35a10a686d6c55a2e12"
+  },
+  {
+    "asset": "assets/images/catalog-0590.jpeg",
+    "catalog_id": 590,
+    "width": 1322,
+    "height": 880,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 16,
+        "页内序号": 1,
+        "对象号": 1913,
+        "建议分类": "02_餐桌椅及组合"
+      }
+    ],
+    "sha256": "6cbb274adf2541e32dd3617037b4baf532843a6f87e875297982288750b65006"
+  },
+  {
+    "asset": "assets/images/catalog-0582.jpeg",
+    "catalog_id": 582,
+    "width": 1599,
+    "height": 1061,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 12,
+        "页内序号": 1,
+        "对象号": 1872,
+        "建议分类": "03_沙发与休闲组合"
+      }
+    ],
+    "sha256": "0bcc1c52c98f80c2ac5b6a17df4bc6f837e832b153c74aba7206c727ced88a94"
+  },
+  {
+    "asset": "assets/images/catalog-0583.jpeg",
+    "catalog_id": 583,
+    "width": 1594,
+    "height": 558,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 13,
+        "页内序号": 1,
+        "对象号": 1900,
+        "建议分类": "03_沙发与休闲组合"
+      }
+    ],
+    "sha256": "895028384348d478550d532b3aa99cf3134473774759117d1a429e75c9c88e0e"
+  },
+  {
+    "asset": "assets/images/catalog-0584.jpeg",
+    "catalog_id": 584,
+    "width": 298,
+    "height": 203,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 13,
+        "页内序号": 2,
+        "对象号": 1885,
+        "建议分类": "03_沙发与休闲组合"
+      }
+    ],
+    "sha256": "67b1d3729c0ad0f2f5fe5c795c5fa127f1c578f730e9ead79ffaddfe53e94e0a"
+  },
+  {
+    "asset": "assets/images/catalog-0632.jpeg",
+    "catalog_id": 632,
+    "width": 1593,
+    "height": 1061,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 19,
+        "页内序号": 1,
+        "对象号": 2004,
+        "建议分类": "03_沙发与休闲组合"
+      }
+    ],
+    "sha256": "b504d7d7077af78fb478b8f237215422f1917a707438b7e25d18d4637c27342e"
+  },
+  {
+    "asset": "assets/images/catalog-0634.jpeg",
+    "catalog_id": 634,
+    "width": 1588,
+    "height": 1043,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 21,
+        "页内序号": 1,
+        "对象号": 2012,
+        "建议分类": "03_沙发与休闲组合"
+      }
+    ],
+    "sha256": "6e5dba78612980a1e301ef4a66733538dda113be44451920d1e4ef022de64c25"
+  },
+  {
+    "asset": "assets/images/catalog-0635.jpeg",
+    "catalog_id": 635,
+    "width": 767,
+    "height": 801,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 22,
+        "页内序号": 1,
+        "对象号": 2024,
+        "建议分类": "91_产品规格与系列小图"
+      }
+    ],
+    "sha256": "8ad4966fdd1de2e6081fb6aa4e228b596c7fd082a94385f9d7ace20952eebdf0"
+  },
+  {
+    "asset": "assets/images/catalog-0657.jpeg",
+    "catalog_id": 657,
+    "width": 1591,
+    "height": 1061,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 25,
+        "页内序号": 1,
+        "对象号": 2071,
+        "建议分类": "03_沙发与休闲组合"
+      }
+    ],
+    "sha256": "e90704fd9c2657cb33e49b36ffe321d6e0165d7f41be2fc5fe2428f175f6a4ff"
+  },
+  {
+    "asset": "assets/images/catalog-0658.jpeg",
+    "catalog_id": 658,
+    "width": 1594,
+    "height": 1066,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 26,
+        "页内序号": 1,
+        "对象号": 2075,
+        "建议分类": "03_沙发与休闲组合"
+      }
+    ],
+    "sha256": "6549cad3c9b06a5f6b28be6727dace1b1d4d4bd58f7e6f7707db7a379ef2f368"
+  },
+  {
+    "asset": "assets/images/catalog-0662.jpeg",
+    "catalog_id": 662,
+    "width": 310,
+    "height": 213,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 29,
+        "页内序号": 3,
+        "对象号": 2093,
+        "建议分类": "91_产品规格与系列小图"
+      }
+    ],
+    "sha256": "fc3fd718ce1fa887122657ba58334a4048ea220ff560e5c68c10d726bac94e2b"
+  },
+  {
+    "asset": "assets/images/catalog-0747.jpeg",
+    "catalog_id": 747,
+    "width": 1594,
+    "height": 1060,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 42,
+        "页内序号": 1,
+        "对象号": 2314,
+        "建议分类": "03_沙发与休闲组合"
+      }
+    ],
+    "sha256": "f8cd1dd9bb82a2f4b152adeb6c6f4480013a4d593b488342d00d238ecd25d0ae"
+  },
+  {
+    "asset": "assets/images/catalog-0748.jpeg",
+    "catalog_id": 748,
+    "width": 1601,
+    "height": 1061,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 43,
+        "页内序号": 1,
+        "对象号": 2318,
+        "建议分类": "03_沙发与休闲组合"
+      }
+    ],
+    "sha256": "62d0fbd3a6d0dee303ca6b10ad1b751c4dc4b125454436f5e6c6a7247b80f694"
+  },
+  {
+    "asset": "assets/images/catalog-0749.jpeg",
+    "catalog_id": 749,
+    "width": 767,
+    "height": 522,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 44,
+        "页内序号": 1,
+        "对象号": 2322,
+        "建议分类": "03_沙发与休闲组合"
+      }
+    ],
+    "sha256": "a4e0e27e8f0719d3746fa1b7adf7a7648412da14f2c2049a9b311032b7a154a5"
+  },
+  {
+    "asset": "assets/images/catalog-0777.jpeg",
+    "catalog_id": 777,
+    "width": 1594,
+    "height": 1061,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 50,
+        "页内序号": 1,
+        "对象号": 2401,
+        "建议分类": "03_沙发与休闲组合"
+      }
+    ],
+    "sha256": "d42360fc3557c1a90b92928887dcb156e27bb1ad94fe76c66e70aacbf33c131a"
+  },
+  {
+    "asset": "assets/images/catalog-0778.jpeg",
+    "catalog_id": 778,
+    "width": 761,
+    "height": 770,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 51,
+        "页内序号": 1,
+        "对象号": 2405,
+        "建议分类": "03_沙发与休闲组合"
+      }
+    ],
+    "sha256": "55912aba1eb5d109285b6ec5c9eec3319cbe662614db1b25c1c6caa25ca5bebc"
+  },
+  {
+    "asset": "assets/images/catalog-0779.jpeg",
+    "catalog_id": 779,
+    "width": 767,
+    "height": 772,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 51,
+        "页内序号": 2,
+        "对象号": 2407,
+        "建议分类": "03_沙发与休闲组合"
+      }
+    ],
+    "sha256": "63588e231f76e559b4d7996a2dd5ce23a8279d163c783bf696c28bfa8373b735"
+  },
+  {
+    "asset": "assets/images/catalog-0809.jpeg",
+    "catalog_id": 809,
+    "width": 1593,
+    "height": 1060,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 58,
+        "页内序号": 1,
+        "对象号": 2577,
+        "建议分类": "03_沙发与休闲组合"
+      }
+    ],
+    "sha256": "8c18082bfb6cc87860c99f5495e31bd77d7ee47297bc73accf8d4503a61b05a4"
+  },
+  {
+    "asset": "assets/images/catalog-0810.jpeg",
+    "catalog_id": 810,
+    "width": 1635,
+    "height": 1131,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 59,
+        "页内序号": 1,
+        "对象号": 2581,
+        "建议分类": "03_沙发与休闲组合"
+      }
+    ],
+    "sha256": "85f59216d2effea396dca7eabfd86d242bb5ad4274b309fcbddca4b6fe1f8270"
+  },
+  {
+    "asset": "assets/images/catalog-0811.jpeg",
+    "catalog_id": 811,
+    "width": 1594,
+    "height": 1061,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 60,
+        "页内序号": 1,
+        "对象号": 2585,
+        "建议分类": "03_沙发与休闲组合"
+      }
+    ],
+    "sha256": "d981c9b0548947c52297b28fc2cb35b6b1096fbf7645a47c5a857031bee00a5f"
+  },
+  {
+    "asset": "assets/images/catalog-0871.jpeg",
+    "catalog_id": 871,
+    "width": 1596,
+    "height": 953,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 68,
+        "页内序号": 1,
+        "对象号": 2860,
+        "建议分类": "03_沙发与休闲组合"
+      }
+    ],
+    "sha256": "5112abe482143095e458cc175a4a7b162e51bf9143b15d9d4be55f7eb5b85de3"
+  },
+  {
+    "asset": "assets/images/catalog-0870.jpeg",
+    "catalog_id": 870,
+    "width": 1594,
+    "height": 1062,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 67,
+        "页内序号": 1,
+        "对象号": 2852,
+        "建议分类": "03_沙发与休闲组合"
+      }
+    ],
+    "sha256": "63e9cef6e8a590f8c60ed7261a808460b6e07afa22604fb4ea9b5afe495ff32b"
+  },
+  {
+    "asset": "assets/images/catalog-0873.jpeg",
+    "catalog_id": 873,
+    "width": 767,
+    "height": 1060,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 69,
+        "页内序号": 2,
+        "对象号": 2910,
+        "建议分类": "03_沙发与休闲组合"
+      }
+    ],
+    "sha256": "eac9fa24eef8a1cb0e7cb9636cf50d7de0166e8ba27bb42dc42be5f231807b27"
+  },
+  {
+    "asset": "assets/images/catalog-0920.jpeg",
+    "catalog_id": 920,
+    "width": 1592,
+    "height": 1063,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 75,
+        "页内序号": 1,
+        "对象号": 3025,
+        "建议分类": "03_沙发与休闲组合"
+      }
+    ],
+    "sha256": "56d16fd38b0d9a26d50fd159d943fc6c2a8da96f5ac024f846cd86be5d4cafad"
+  },
+  {
+    "asset": "assets/images/catalog-0909.jpeg",
+    "catalog_id": 909,
+    "width": 1594,
+    "height": 1040,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 72,
+        "页内序号": 1,
+        "对象号": 2992,
+        "建议分类": "03_沙发与休闲组合"
+      }
+    ],
+    "sha256": "c016143a910c85301640c569a0bf6f1419d283eec6586cfe2e9b161b7ce81676"
+  },
+  {
+    "asset": "assets/images/catalog-0910.jpeg",
+    "catalog_id": 910,
+    "width": 1593,
+    "height": 1063,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 73,
+        "页内序号": 1,
+        "对象号": 3004,
+        "建议分类": "03_沙发与休闲组合"
+      }
+    ],
+    "sha256": "da413dfb54bb8dc0123c53ec7675f98731c16522963f2d5de260d10a77f2b414"
+  },
+  {
+    "asset": "assets/images/catalog-0659.jpeg",
+    "catalog_id": 659,
+    "width": 1593,
+    "height": 1063,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 28,
+        "页内序号": 1,
+        "对象号": 2081,
+        "建议分类": "02_餐桌椅及组合"
+      }
+    ],
+    "sha256": "8d7504d2ed868da0301b6fd75751a844d5e7b7feab17956d0a7b3ddc32fa5373"
+  },
+  {
+    "asset": "assets/images/catalog-0681.jpeg",
+    "catalog_id": 681,
+    "width": 1594,
+    "height": 1063,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 32,
+        "页内序号": 1,
+        "对象号": 2133,
+        "建议分类": "02_餐桌椅及组合"
+      }
+    ],
+    "sha256": "575997bfb193162ece878c8fab81964c93e95d620c227f4d0e04309f04654484"
+  },
+  {
+    "asset": "assets/images/catalog-0696.jpeg",
+    "catalog_id": 696,
+    "width": 196,
+    "height": 131,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 35,
+        "页内序号": 12,
+        "对象号": 2183,
+        "建议分类": "91_产品规格与系列小图"
+      }
+    ],
+    "sha256": "554f23cbaff21b2564325e427387fb25f64cb1ee46382fa2cef614e4ee6b7b5b"
+  },
+  {
+    "asset": "assets/images/catalog-0753.jpeg",
+    "catalog_id": 753,
+    "width": 1627,
+    "height": 1114,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 46,
+        "页内序号": 1,
+        "对象号": 2334,
+        "建议分类": "02_餐桌椅及组合"
+      }
+    ],
+    "sha256": "1232555350b7e0183848b0850dba257876626903151b83052bcf6633a0b299e5"
+  },
+  {
+    "asset": "assets/images/catalog-0754.jpeg",
+    "catalog_id": 754,
+    "width": 1594,
+    "height": 1062,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 47,
+        "页内序号": 1,
+        "对象号": 2338,
+        "建议分类": "02_餐桌椅及组合"
+      }
+    ],
+    "sha256": "76e6a237b81516593d47a04b741f7df4f5a8d0e726cd8651a80658befc3270b3"
+  },
+  {
+    "asset": "assets/images/catalog-0764.jpeg",
+    "catalog_id": 764,
+    "width": 146,
+    "height": 146,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 49,
+        "页内序号": 10,
+        "对象号": 2382,
+        "建议分类": "91_产品规格与系列小图"
+      }
+    ],
+    "sha256": "5ce7add1e97062381bd08210c55e2fd28fac722b723cfb782652b18cc73e7f70"
+  },
+  {
+    "asset": "assets/images/catalog-0793.jpeg",
+    "catalog_id": 793,
+    "width": 1592,
+    "height": 1068,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 55,
+        "页内序号": 1,
+        "对象号": 2539,
+        "建议分类": "02_餐桌椅及组合"
+      }
+    ],
+    "sha256": "9dbce627b911aba286b2508b66407fb36d97eddcf0248c8faf7a1f763c6f1657"
+  },
+  {
+    "asset": "assets/images/catalog-1024.jpeg",
+    "catalog_id": 1024,
+    "width": 1594,
+    "height": 1063,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 95,
+        "页内序号": 1,
+        "对象号": 3354,
+        "建议分类": "02_餐桌椅及组合"
+      }
+    ],
+    "sha256": "ed01aa67f39c613f85172fd23289cfb90e26dcc77ba5828573e53e83a89f8788"
+  },
+  {
+    "asset": "assets/images/catalog-1027.jpeg",
+    "catalog_id": 1027,
+    "width": 691,
+    "height": 493,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 96,
+        "页内序号": 3,
+        "对象号": 3362,
+        "建议分类": "09_多品类组合画面"
+      }
+    ],
+    "sha256": "bf4595457421f2c33a67e1f3ec434e160f5543d027c2bd9a54da17b4223a86ac"
+  },
+  {
+    "asset": "assets/images/catalog-0931.jpeg",
+    "catalog_id": 931,
+    "width": 1520,
+    "height": 1029,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 80,
+        "页内序号": 1,
+        "对象号": 3090,
+        "建议分类": "02_餐桌椅及组合"
+      }
+    ],
+    "sha256": "9fdcd64fc42fd0ae6b3770499ce3c6791461b3d72f9b5ff05aef46a9c06128d9"
+  },
+  {
+    "asset": "assets/images/catalog-0935.jpeg",
+    "catalog_id": 935,
+    "width": 766,
+    "height": 555,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 81,
+        "页内序号": 4,
+        "对象号": 3100,
+        "建议分类": "02_餐桌椅及组合"
+      }
+    ],
+    "sha256": "c1420bbab729270b8f9dbaef1829f01a0e2250cc67c03677bd8053682261a1b5"
+  },
+  {
+    "asset": "assets/images/catalog-0993.jpeg",
+    "catalog_id": 993,
+    "width": 632,
+    "height": 410,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 87,
+        "页内序号": 2,
+        "对象号": 3264,
+        "建议分类": "02_餐桌椅及组合"
+      }
+    ],
+    "sha256": "1a9279850ffd7f71d71e70eb4d807a739ab5f54d75c3ef7a42ac02ddefa87712"
+  },
+  {
+    "asset": "assets/images/catalog-1045.jpeg",
+    "catalog_id": 1045,
+    "width": 1561,
+    "height": 1062,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 98,
+        "页内序号": 1,
+        "对象号": 3393,
+        "建议分类": "02_餐桌椅及组合"
+      }
+    ],
+    "sha256": "dd1dcdfc190d3d3451e6a570282330d1e49c6fc76ad9d548a2b4c4729ec83637"
+  },
+  {
+    "asset": "assets/images/catalog-1076.jpeg",
+    "catalog_id": 1076,
+    "width": 1625,
+    "height": 578,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 106,
+        "页内序号": 1,
+        "对象号": 3487,
+        "建议分类": "02_餐桌椅及组合"
+      }
+    ],
+    "sha256": "4bd1c0d455615029cbec6fdc8aea369bc434473044567d8bcf7a5efca3f2a777"
+  },
+  {
+    "asset": "assets/images/catalog-1078.jpeg",
+    "catalog_id": 1078,
+    "width": 718,
+    "height": 462,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 106,
+        "页内序号": 3,
+        "对象号": 3491,
+        "建议分类": "02_餐桌椅及组合"
+      }
+    ],
+    "sha256": "b94aef3e6b2b2450a5115da153b62717d842440676984f6709b018f28e6c1da3"
+  },
+  {
+    "asset": "assets/images/catalog-1195.jpeg",
+    "catalog_id": 1195,
+    "width": 1336,
+    "height": 1059,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 126,
+        "页内序号": 1,
+        "对象号": 3913,
+        "建议分类": "02_餐桌椅及组合"
+      }
+    ],
+    "sha256": "2ec0a370397ac6e2c4e00550d3e00612b2289c6845cbdd3a87da61c68c1ef097"
+  },
+  {
+    "asset": "assets/images/catalog-1199.jpeg",
+    "catalog_id": 1199,
+    "width": 767,
+    "height": 521,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 127,
+        "页内序号": 4,
+        "对象号": 3922,
+        "建议分类": "91_产品规格与系列小图"
+      }
+    ],
+    "sha256": "fdc71de73facfb78f851d850f1a77284586a00d6bb3539db7438198484f56d8b"
+  },
+  {
+    "asset": "assets/images/catalog-1202.jpeg",
+    "catalog_id": 1202,
+    "width": 767,
+    "height": 531,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 127,
+        "页内序号": 10,
+        "对象号": 3928,
+        "建议分类": "91_产品规格与系列小图"
+      }
+    ],
+    "sha256": "cb6622b3571eb742a9a83afb6bddd2714773f4129d78a44d57d3743b75a5623f"
+  },
+  {
+    "asset": "assets/images/catalog-0592.jpeg",
+    "catalog_id": 592,
+    "width": 1579,
+    "height": 1053,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 17,
+        "页内序号": 1,
+        "对象号": 1919,
+        "建议分类": "01_躺椅与日光床"
+      }
+    ],
+    "sha256": "bc6811e23dfdf36fff015a694d2afadce550da298b4bc9c32e2277f3e1537489"
+  },
+  {
+    "asset": "assets/images/catalog-0609.jpeg",
+    "catalog_id": 609,
+    "width": 212,
+    "height": 128,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 18,
+        "页内序号": 17,
+        "对象号": 1979,
+        "建议分类": "91_产品规格与系列小图"
+      }
+    ],
+    "sha256": "bcddb3665316a31aed0814d8d8ad952ff4547456488dee9401e7e1847330adc6"
+  },
+  {
+    "asset": "assets/images/catalog-0627.jpeg",
+    "catalog_id": 627,
+    "width": 348,
+    "height": 232,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 18,
+        "页内序号": 39,
+        "对象号": 1940,
+        "建议分类": "91_产品规格与系列小图"
+      }
+    ],
+    "sha256": "fe23909a1b5c576977d71de778dbfbd1c2549acaf25b7dcde08c59dc199c8a1f"
+  },
+  {
+    "asset": "assets/images/catalog-0684.jpeg",
+    "catalog_id": 684,
+    "width": 1521,
+    "height": 902,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 34,
+        "页内序号": 1,
+        "对象号": 2143,
+        "建议分类": "01_躺椅与日光床"
+      }
+    ],
+    "sha256": "e806ec7b9883217255c192aaa55d038331c25f665a66673d5c0b07820f3d6ed2"
+  },
+  {
+    "asset": "assets/images/catalog-0699.jpeg",
+    "catalog_id": 699,
+    "width": 212,
+    "height": 142,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 35,
+        "页内序号": 16,
+        "对象号": 2189,
+        "建议分类": "91_产品规格与系列小图"
+      }
+    ],
+    "sha256": "48d861f01f6facf5ac61fcec2bfbb426cddea806632007358342b303bf48e72c"
+  },
+  {
+    "asset": "assets/images/catalog-1082.jpeg",
+    "catalog_id": 1082,
+    "width": 1626,
+    "height": 935,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 108,
+        "页内序号": 1,
+        "对象号": 3504,
+        "建议分类": "01_躺椅与日光床"
+      }
+    ],
+    "sha256": "d2800a8ad369b16e49559be667a5c8ccff1a2accfcb6f7a4acd7b84eb0f1f280"
+  },
+  {
+    "asset": "assets/images/catalog-0704.jpeg",
+    "catalog_id": 704,
+    "width": 1593,
+    "height": 866,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 36,
+        "页内序号": 1,
+        "对象号": 2198,
+        "建议分类": "03_沙发与休闲组合"
+      }
+    ],
+    "sha256": "b039b3eeba1ff75918bd89c5585b60a2787e1ecf457ab54c830041f4c230c0b3"
+  },
+  {
+    "asset": "assets/images/catalog-0710.jpeg",
+    "catalog_id": 710,
+    "width": 163,
+    "height": 109,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 38,
+        "页内序号": 6,
+        "对象号": 2219,
+        "建议分类": "91_产品规格与系列小图"
+      }
+    ],
+    "sha256": "8544b2642c33befc20db6f938311b5a61e63cc01ed798c5f3b17967f8c6dfcb7"
+  },
+  {
+    "asset": "assets/images/catalog-0711.jpeg",
+    "catalog_id": 711,
+    "width": 768,
+    "height": 994,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 38,
+        "页内序号": 7,
+        "对象号": 2221,
+        "建议分类": "91_产品规格与系列小图"
+      }
+    ],
+    "sha256": "0544821bdbcb28ec29c98a8808f8c9ecbbf495ce592d0a0ec648263e07a33b37"
+  },
+  {
+    "asset": "assets/images/catalog-0755.jpeg",
+    "catalog_id": 755,
+    "width": 1057,
+    "height": 733,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 48,
+        "页内序号": 1,
+        "对象号": 2342,
+        "建议分类": "01_躺椅与日光床"
+      }
+    ],
+    "sha256": "56ef6dffea70ab7df8ac04ff681c0cfea1f524214d8203147d2671f24b7e8fc2"
+  },
+  {
+    "asset": "assets/images/catalog-0756.jpeg",
+    "catalog_id": 756,
+    "width": 519,
+    "height": 412,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 48,
+        "页内序号": 2,
+        "对象号": 2344,
+        "建议分类": "01_躺椅与日光床"
+      }
+    ],
+    "sha256": "c57eae1d4874ffdbfece07f3e79783c5d400b5558b2b04af0c4d8f2f23925267"
+  },
+  {
+    "asset": "assets/images/catalog-0772.jpeg",
+    "catalog_id": 772,
+    "width": 219,
+    "height": 146,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 49,
+        "页内序号": 20,
+        "对象号": 2349,
+        "建议分类": "91_产品规格与系列小图"
+      }
+    ],
+    "sha256": "440eb702e8d88576340fdb817d98a6a22cea7724e86813917e5c3490483a5012"
+  },
+  {
+    "asset": "assets/images/catalog-1000.jpeg",
+    "catalog_id": 1000,
+    "width": 1486,
+    "height": 986,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 91,
+        "页内序号": 1,
+        "对象号": 3285,
+        "建议分类": "01_躺椅与日光床"
+      }
+    ],
+    "sha256": "79fff8c3c32a3af85fda528ee9831cef5586705d4d648552cb29df3a12793f7a"
+  },
+  {
+    "asset": "assets/images/catalog-1005.jpeg",
+    "catalog_id": 1005,
+    "width": 225,
+    "height": 119,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 92,
+        "页内序号": 8,
+        "对象号": 3313,
+        "建议分类": "91_产品规格与系列小图"
+      }
+    ],
+    "sha256": "73e2ba8181edff9db8fd3dd9b4b1fe4b6756b17b1d89a0723ec4ed1cc2979aae"
+  },
+  {
+    "asset": "assets/images/catalog-1084.jpeg",
+    "catalog_id": 1084,
+    "width": 202,
+    "height": 135,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 109,
+        "页内序号": 2,
+        "对象号": 3538,
+        "建议分类": "91_产品规格与系列小图"
+      }
+    ],
+    "sha256": "1e2118f513df96fa07c516049bf7730e8ab1d59c584e3622954540b35acd3c7a"
+  },
+  {
+    "asset": "assets/images/catalog-1165.jpeg",
+    "catalog_id": 1165,
+    "width": 1591,
+    "height": 1059,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 122,
+        "页内序号": 1,
+        "对象号": 3759,
+        "建议分类": "01_躺椅与日光床/圆床与带篷休闲床"
+      }
+    ],
+    "sha256": "4cb285cf99fb263870a1fe68a5d96796f55152673ed380216ec961ccf7ddce1d"
+  },
+  {
+    "asset": "assets/images/catalog-1169.jpeg",
+    "catalog_id": 1169,
+    "width": 1110,
+    "height": 938,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 123,
+        "页内序号": 6,
+        "对象号": 3771,
+        "建议分类": "01_躺椅与日光床/圆床与带篷休闲床"
+      }
+    ],
+    "sha256": "631a11803aa682c42f17b6540a10ace771cb83f013897508ce5228dc6d0f5682"
+  },
+  {
+    "asset": "assets/images/catalog-1166.jpeg",
+    "catalog_id": 1166,
+    "width": 210,
+    "height": 127,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 123,
+        "页内序号": 1,
+        "对象号": 3763,
+        "建议分类": "01_躺椅与日光床/圆床与带篷休闲床"
+      }
+    ],
+    "sha256": "539eb123193fffabdfcaf73b3388bc59d6f2b7a8f5c073b6a77dab140358de09"
+  },
+  {
+    "asset": "assets/images/catalog-0649.jpeg",
+    "catalog_id": 649,
+    "width": 1594,
+    "height": 1061,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 23,
+        "页内序号": 1,
+        "对象号": 2049,
+        "建议分类": "05_秋千与吊篮/带篷及多人秋千"
+      }
+    ],
+    "sha256": "f1515f8adeb81b09b6f7406beec7a99c6730cca01a9ef6541f5ccb7f5ea47d67"
+  },
+  {
+    "asset": "assets/images/catalog-0652.jpeg",
+    "catalog_id": 652,
+    "width": 766,
+    "height": 952,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 24,
+        "页内序号": 6,
+        "对象号": 2058,
+        "建议分类": "05_秋千与吊篮/带篷及多人秋千"
+      }
+    ],
+    "sha256": "8fbdbb367dd50ba663705800e7f24a01d62e891a792249c7e9f9b3ea8371831e"
+  },
+  {
+    "asset": "assets/images/catalog-0656.jpeg",
+    "catalog_id": 656,
+    "width": 764,
+    "height": 495,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 24,
+        "页内序号": 10,
+        "对象号": 2066,
+        "建议分类": "05_秋千与吊篮/带篷及多人秋千"
+      }
+    ],
+    "sha256": "65ab6c49b19d811213849a80ecf1beda1588c55ad9ce8624ecf2bbfbec940608"
+  },
+  {
+    "asset": "assets/images/catalog-1344.jpeg",
+    "catalog_id": 1344,
+    "width": 1751,
+    "height": 1059,
+    "sources": [
+      {
+        "图册": "秋千.pdf",
+        "PDF页码": 18,
+        "页内序号": 2,
+        "对象号": 1261,
+        "建议分类": "05_秋千与吊篮/单人吊篮及悬挂椅"
+      }
+    ],
+    "sha256": "2afb211562d7603cb05f32dc8ec0995ab377a5b0adbc6f5712f60b732b12a93f"
+  },
+  {
+    "asset": "assets/images/catalog-1345.jpeg",
+    "catalog_id": 1345,
+    "width": 631,
+    "height": 947,
+    "sources": [
+      {
+        "图册": "秋千.pdf",
+        "PDF页码": 18,
+        "页内序号": 3,
+        "对象号": 1262,
+        "建议分类": "05_秋千与吊篮/单人吊篮及悬挂椅"
+      }
+    ],
+    "sha256": "44d91155d9fdba584f2d311258357568878a5536fde878e56de40013c47dda05"
+  },
+  {
+    "asset": "assets/images/catalog-1343.jpeg",
+    "catalog_id": 1343,
+    "width": 568,
+    "height": 343,
+    "sources": [
+      {
+        "图册": "秋千.pdf",
+        "PDF页码": 18,
+        "页内序号": 1,
+        "对象号": 326,
+        "建议分类": "05_秋千与吊篮/单人吊篮及悬挂椅"
+      }
+    ],
+    "sha256": "49cb6aa0729069efe7179f0388bcebb7a241d1f5c1eb24eae557a240f98e90ca"
+  },
+  {
+    "asset": "assets/images/catalog-1338.jpeg",
+    "catalog_id": 1338,
+    "width": 747,
+    "height": 851,
+    "sources": [
+      {
+        "图册": "秋千.pdf",
+        "PDF页码": 15,
+        "页内序号": 3,
+        "对象号": 560,
+        "建议分类": "05_秋千与吊篮/带篷及多人秋千"
+      }
+    ],
+    "sha256": "262b4b43f0d81a023ae5306cf3a84bd39099e63e8842284007a03370747d84fe"
+  },
+  {
+    "asset": "assets/images/catalog-1342.jpeg",
+    "catalog_id": 1342,
+    "width": 1420,
+    "height": 1013,
+    "sources": [
+      {
+        "图册": "秋千.pdf",
+        "PDF页码": 17,
+        "页内序号": 1,
+        "对象号": 1254,
+        "建议分类": "05_秋千与吊篮/带篷及多人秋千"
+      }
+    ],
+    "sha256": "c31001514af71d742397d2b46e168aa822305d87c6e2c43d91ab8bba4247140e"
+  },
+  {
+    "asset": "assets/images/catalog-1374.jpeg",
+    "catalog_id": 1374,
+    "width": 813,
+    "height": 1219,
+    "sources": [
+      {
+        "图册": "秋千.pdf",
+        "PDF页码": 24,
+        "页内序号": 2,
+        "对象号": 1412,
+        "建议分类": "05_秋千与吊篮/带篷及多人秋千"
+      }
+    ],
+    "sha256": "1afc495f20920f374841f7efc9f5ec5ac291b4b010bf2f574598096c239a1ec5"
+  },
+  {
+    "asset": "assets/images/catalog-1401.jpeg",
+    "catalog_id": 1401,
+    "width": 1817,
+    "height": 2405,
+    "sources": [
+      {
+        "图册": "秋千.pdf",
+        "PDF页码": 31,
+        "页内序号": 1,
+        "对象号": 1492,
+        "建议分类": "05_秋千与吊篮/单人吊篮及悬挂椅"
+      }
+    ],
+    "sha256": "609d3465e877ee2af396776c42a55457a13bca2b0e469c605d18556c1b304d0b"
+  },
+  {
+    "asset": "assets/images/catalog-1381.jpeg",
+    "catalog_id": 1381,
+    "width": 1148,
+    "height": 1591,
+    "sources": [
+      {
+        "图册": "秋千.pdf",
+        "PDF页码": 27,
+        "页内序号": 1,
+        "对象号": 706,
+        "建议分类": "05_秋千与吊篮/单人吊篮及悬挂椅"
+      }
+    ],
+    "sha256": "3bc3fa02f8aead2ba5c1441322c5d0d0500c75163995b46b6479f7fa65c7ae41"
+  },
+  {
+    "asset": "assets/images/catalog-1380.jpeg",
+    "catalog_id": 1380,
+    "width": 829,
+    "height": 1126,
+    "sources": [
+      {
+        "图册": "秋千.pdf",
+        "PDF页码": 26,
+        "页内序号": 1,
+        "对象号": 108,
+        "建议分类": "05_秋千与吊篮/单人吊篮及悬挂椅"
+      }
+    ],
+    "sha256": "2cf05359cd5709941da786adf9ac454fe9c28a7f87f15ec55fd40ac13925c32c"
+  },
+  {
+    "asset": "assets/images/catalog-1427.jpeg",
+    "catalog_id": 1427,
+    "width": 2469,
+    "height": 2469,
+    "sources": [
+      {
+        "图册": "伞新画册27.pdf",
+        "PDF页码": 1,
+        "页内序号": 1,
+        "对象号": 286,
+        "建议分类": "06_遮阳伞/侧立伞"
+      }
+    ],
+    "sha256": "8af83366301cddaae7963ea417d6777103ddf1a6fb39a2bad52475fb0529eea1"
+  },
+  {
+    "asset": "assets/images/catalog-1430.jpeg",
+    "catalog_id": 1430,
+    "width": 1122,
+    "height": 1122,
+    "sources": [
+      {
+        "图册": "伞新画册27.pdf",
+        "PDF页码": 4,
+        "页内序号": 1,
+        "对象号": 12,
+        "建议分类": "06_遮阳伞/侧立伞"
+      }
+    ],
+    "sha256": "2a980baef6a371daf8fa0828662c4ddbbda06133055b7d3cdd16526fa084c711"
+  },
+  {
+    "asset": "assets/images/catalog-1431.jpeg",
+    "catalog_id": 1431,
+    "width": 1122,
+    "height": 1122,
+    "sources": [
+      {
+        "图册": "伞新画册27.pdf",
+        "PDF页码": 5,
+        "页内序号": 1,
+        "对象号": 16,
+        "建议分类": "06_遮阳伞/侧立伞"
+      }
+    ],
+    "sha256": "ef150c00ffa69bf12bf62b2a1631f8b66f95fb795ef1da4d59bbb019290731e1"
+  },
+  {
+    "asset": "assets/images/catalog-1440.jpeg",
+    "catalog_id": 1440,
+    "width": 1122,
+    "height": 1122,
+    "sources": [
+      {
+        "图册": "伞新画册27.pdf",
+        "PDF页码": 14,
+        "页内序号": 1,
+        "对象号": 52,
+        "建议分类": "06_遮阳伞/侧立伞"
+      }
+    ],
+    "sha256": "9dc95ceba302faef840dbc4ca932bef11890194a152f1308dc52029f933ae490"
+  },
+  {
+    "asset": "assets/images/catalog-1447.jpeg",
+    "catalog_id": 1447,
+    "width": 1122,
+    "height": 1122,
+    "sources": [
+      {
+        "图册": "伞新画册27.pdf",
+        "PDF页码": 21,
+        "页内序号": 1,
+        "对象号": 80,
+        "建议分类": "06_遮阳伞/侧立伞"
+      }
+    ],
+    "sha256": "cf7abfc1cd1674c3eedddd5f29bcf20398f24bc35befb0d8782018f0cba71cd8"
+  },
+  {
+    "asset": "assets/images/catalog-1467.jpeg",
+    "catalog_id": 1467,
+    "width": 1122,
+    "height": 1122,
+    "sources": [
+      {
+        "图册": "伞新画册27.pdf",
+        "PDF页码": 41,
+        "页内序号": 1,
+        "对象号": 160,
+        "建议分类": "06_遮阳伞/侧立伞"
+      }
+    ],
+    "sha256": "e87b42f53821de42a14218f8c76cf71a5450a94020c7948386f84ecf5637288d"
+  },
+  {
+    "asset": "assets/images/catalog-0818.jpeg",
+    "catalog_id": 818,
+    "width": 703,
+    "height": 639,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 64,
+        "页内序号": 3,
+        "对象号": 2707,
+        "建议分类": "07_凉亭与遮阳棚"
+      }
+    ],
+    "sha256": "e4703f8c6aeb63f202c0068e76d4a649ca7782dad28acf1893a4c24b57073962"
+  },
+  {
+    "asset": "assets/images/catalog-0816.jpeg",
+    "catalog_id": 816,
+    "width": 187,
+    "height": 190,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 64,
+        "页内序号": 1,
+        "对象号": 2699,
+        "建议分类": "07_凉亭与遮阳棚"
+      }
+    ],
+    "sha256": "d26312fab203bdb928ae3fbbd1af0bcaa268e9386d9de9fca21c5b18b2e6b3e3"
+  },
+  {
+    "asset": "assets/images/catalog-0824.jpeg",
+    "catalog_id": 824,
+    "width": 299,
+    "height": 200,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 64,
+        "页内序号": 9,
+        "对象号": 2731,
+        "建议分类": "07_凉亭与遮阳棚"
+      }
+    ],
+    "sha256": "394fea9147d8b296a54645a8abb56cae9ab1e237c191b355dc42c0273d36a079"
+  },
+  {
+    "asset": "assets/images/catalog-1490.jpeg",
+    "catalog_id": 1490,
+    "width": 1122,
+    "height": 1122,
+    "sources": [
+      {
+        "图册": "伞新画册27.pdf",
+        "PDF页码": 64,
+        "页内序号": 1,
+        "对象号": 252,
+        "建议分类": "07_凉亭与遮阳棚"
+      }
+    ],
+    "sha256": "edd1858ef3bb7a43d174023553f6fafd0b3019bfa63c21a7ad4f4db8a17b0d4d"
+  },
+  {
+    "asset": "assets/images/catalog-1489.jpeg",
+    "catalog_id": 1489,
+    "width": 1122,
+    "height": 1122,
+    "sources": [
+      {
+        "图册": "伞新画册27.pdf",
+        "PDF页码": 63,
+        "页内序号": 1,
+        "对象号": 248,
+        "建议分类": "07_凉亭与遮阳棚"
+      }
+    ],
+    "sha256": "41ce3d899a5228642b5eb53e28c21ff72bf78b4e33fd8450dc7b9c3fc2d75846"
+  },
+  {
+    "asset": "assets/images/catalog-1491.jpeg",
+    "catalog_id": 1491,
+    "width": 1122,
+    "height": 1122,
+    "sources": [
+      {
+        "图册": "伞新画册27.pdf",
+        "PDF页码": 65,
+        "页内序号": 1,
+        "对象号": 256,
+        "建议分类": "07_凉亭与遮阳棚"
+      }
+    ],
+    "sha256": "b892bc50abd1f18780db8ea67695161b1de2ef39e866ed8b833d97184786a19a"
+  },
+  {
+    "asset": "assets/images/catalog-1203.jpeg",
+    "catalog_id": 1203,
+    "width": 786,
+    "height": 631,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 128,
+        "页内序号": 1,
+        "对象号": 3950,
+        "建议分类": "10_茶几边桌"
+      }
+    ],
+    "sha256": "47ef4733ad6896daf0bb274db66c5e7541aab247da484948d80da16dda416697"
+  },
+  {
+    "asset": "assets/images/catalog-1208.jpeg",
+    "catalog_id": 1208,
+    "width": 490,
+    "height": 451,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 128,
+        "页内序号": 12,
+        "对象号": 3939,
+        "建议分类": "10_茶几边桌"
+      }
+    ],
+    "sha256": "cf0fd04269182cfef85a04ca385bbfbb5967ff2b72678f6af6e82d72de2eeb14"
+  },
+  {
+    "asset": "assets/images/catalog-1206.jpeg",
+    "catalog_id": 1206,
+    "width": 458,
+    "height": 305,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 128,
+        "页内序号": 10,
+        "对象号": 3956,
+        "建议分类": "10_茶几边桌"
+      }
+    ],
+    "sha256": "74a97a0fad3569633a1cf68e5aad2d2a7fe0fd6de77bc6b545243db31a1efcf8"
+  },
+  {
+    "asset": "assets/images/catalog-1215.jpeg",
+    "catalog_id": 1215,
+    "width": 768,
+    "height": 560,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 129,
+        "页内序号": 10,
+        "对象号": 3969,
+        "建议分类": "11_户外餐车"
+      }
+    ],
+    "sha256": "818d183865884db3af33cff1bc93dea8f998ddd13fd2358bac882c38e85c56f6"
+  },
+  {
+    "asset": "assets/images/catalog-1213.jpeg",
+    "catalog_id": 1213,
+    "width": 368,
+    "height": 298,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 129,
+        "页内序号": 6,
+        "对象号": 3965,
+        "建议分类": "11_户外餐车"
+      }
+    ],
+    "sha256": "8be17cc3d14097ba48272f615838cf01aa8fdb94f0f42979409fa02f7cda08d5"
+  },
+  {
+    "asset": "assets/images/catalog-1214.jpeg",
+    "catalog_id": 1214,
+    "width": 350,
+    "height": 363,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 129,
+        "页内序号": 7,
+        "对象号": 3967,
+        "建议分类": "11_户外餐车"
+      }
+    ],
+    "sha256": "a6981f38b931c31c07e11d7089e9196d5ea72dfa618b446950fed078f6b2c403"
+  },
+  {
+    "asset": "assets/images/catalog-1492.png",
+    "catalog_id": 1492,
+    "width": 863,
+    "height": 446,
+    "sources": [
+      {
+        "图册": "伞新画册27.pdf",
+        "PDF页码": 66,
+        "页内序号": 1,
+        "对象号": 290,
+        "建议分类": "08_户外灯具"
+      }
+    ],
+    "sha256": "cb11d0759978b224824582167093c04896766d303ba50420be56b5b8357ad568"
+  },
+  {
+    "asset": "assets/images/catalog-1242.jpeg",
+    "catalog_id": 1242,
+    "width": 535,
+    "height": 390,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 133,
+        "页内序号": 3,
+        "对象号": 4087,
+        "建议分类": "08_户外灯具"
+      }
+    ],
+    "sha256": "7567f5ce258ba45b5cbf5178f4a2363d6c2541008ce5ee639d65350f6677a1f2"
+  },
+  {
+    "asset": "assets/images/catalog-1241.jpeg",
+    "catalog_id": 1241,
+    "width": 534,
+    "height": 389,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 133,
+        "页内序号": 2,
+        "对象号": 4085,
+        "建议分类": "08_户外灯具"
+      }
+    ],
+    "sha256": "b3126405a11ea85cd846902af7c636b88ceaf9b0f2a26f88f22719ee8ad10710"
+  },
+  {
+    "asset": "assets/images/catalog-1322.jpeg",
+    "catalog_id": 1322,
+    "width": 419,
+    "height": 284,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 137,
+        "页内序号": 19,
+        "对象号": 4330,
+        "建议分类": "90_目录与综合展示"
+      }
+    ],
+    "sha256": "f594855340d85261a2379f54aee7fc52e3fac92eeddb534bb28f2f5228338fd0"
+  },
+  {
+    "asset": "assets/images/catalog-0401.jpeg",
+    "catalog_id": 401,
+    "width": 763,
+    "height": 681,
+    "sources": [
+      {
+        "图册": "2025年露管类产品目录1.pdf",
+        "PDF页码": 118,
+        "页内序号": 3,
+        "对象号": 823,
+        "建议分类": "03_沙发与休闲组合"
+      }
+    ],
+    "sha256": "30d5db2f1c9f80b520c501bf30d06088104bcc1b87c1187268af6347ce765314"
+  },
+  {
+    "asset": "assets/images/catalog-1273.png",
+    "catalog_id": 1273,
+    "width": 634,
+    "height": 552,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 134,
+        "页内序号": 15,
+        "对象号": 4221,
+        "建议分类": "92_材质与工艺"
+      }
+    ],
+    "sha256": "2cf4653ba4704d861509b3c78a6fb4c136dc0a1c8f71073415245cbf0a81090e"
+  },
+  {
+    "asset": "assets/images/catalog-0391.jpeg",
+    "catalog_id": 391,
+    "width": 3002,
+    "height": 2001,
+    "sources": [
+      {
+        "图册": "2025年露管类产品目录1.pdf",
+        "PDF页码": 113,
+        "页内序号": 3,
+        "对象号": 792,
+        "建议分类": "03_沙发与休闲组合"
+      }
+    ],
+    "sha256": "f703f0acdeee11d8642895e0be53f047d0b0b83f003eb32c1931e63c231d18f8"
+  },
+  {
+    "asset": "assets/images/catalog-0392.jpeg",
+    "catalog_id": 392,
+    "width": 2837,
+    "height": 1891,
+    "sources": [
+      {
+        "图册": "2025年露管类产品目录1.pdf",
+        "PDF页码": 113,
+        "页内序号": 4,
+        "对象号": 793,
+        "建议分类": "03_沙发与休闲组合"
+      }
+    ],
+    "sha256": "85841285b2fc48a1587f1cb50bb33f0b24a7e5be1970475e8b30b6e2d666efa6"
+  },
+  {
+    "asset": "assets/images/catalog-1105.jpeg",
+    "catalog_id": 1105,
+    "width": 1591,
+    "height": 1060,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 112,
+        "页内序号": 1,
+        "对象号": 3578,
+        "建议分类": "01_躺椅与日光床"
+      }
+    ],
+    "sha256": "30d4d5ffe7c540cf06295a19b4e24850deba008f98544cdb71fc1987eaf9d5ca"
+  },
+  {
+    "asset": "assets/images/catalog-1282.jpeg",
+    "catalog_id": 1282,
+    "width": 764,
+    "height": 318,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 135,
+        "页内序号": 3,
+        "对象号": 4244,
+        "建议分类": "90_目录与综合展示"
+      }
+    ],
+    "sha256": "e03f9d64f730893d1ed6d5b64d6431ddcce47aba45cd831493bcf63fe4dea14b"
+  },
+  {
+    "asset": "assets/images/catalog-1291.jpeg",
+    "catalog_id": 1291,
+    "width": 666,
+    "height": 311,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 136,
+        "页内序号": 7,
+        "对象号": 4263,
+        "建议分类": "90_目录与综合展示"
+      }
+    ],
+    "sha256": "10d3497c7f6dd7d43ce59af561d6004c79252da898d39000b1997f4ab33d5942"
+  },
+  {
+    "asset": "assets/images/catalog-1299.jpeg",
+    "catalog_id": 1299,
+    "width": 433,
+    "height": 263,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 136,
+        "页内序号": 15,
+        "对象号": 4277,
+        "建议分类": "90_目录与综合展示"
+      }
+    ],
+    "sha256": "cffdaead3539aebd8e5d95387637ea1a5248bf8a96b5d5ecffc014cbdc100fd6"
+  },
+  {
+    "asset": "assets/images/catalog-1302.jpeg",
+    "catalog_id": 1302,
+    "width": 584,
+    "height": 342,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 136,
+        "页内序号": 18,
+        "对象号": 4283,
+        "建议分类": "90_目录与综合展示"
+      }
+    ],
+    "sha256": "52cdd53cddf1eb2b9c4549ae28e5234c52793fbdabacdfbbca33967ea88a2bf6"
+  },
+  {
+    "asset": "assets/images/catalog-1314.jpeg",
+    "catalog_id": 1314,
+    "width": 388,
+    "height": 267,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 137,
+        "页内序号": 11,
+        "对象号": 4315,
+        "建议分类": "90_目录与综合展示"
+      }
+    ],
+    "sha256": "8c7aac29cb82c648b37d07a993bd27f41beb70fd10f136cdd904f8c4e99714b5"
+  },
+  {
+    "asset": "assets/images/catalog-1403.jpeg",
+    "catalog_id": 1403,
+    "width": 1375,
+    "height": 1836,
+    "sources": [
+      {
+        "图册": "秋千.pdf",
+        "PDF页码": 32,
+        "页内序号": 1,
+        "对象号": 1504,
+        "建议分类": "05_秋千与吊篮/单人吊篮及悬挂椅"
+      }
+    ],
+    "sha256": "8c26cb72291bc9c32665a6475864052a0a60e3504e5d4dde1bc94692d353b4d7"
+  },
+  {
+    "asset": "assets/images/catalog-1062.jpeg",
+    "catalog_id": 1062,
+    "width": 1592,
+    "height": 708,
+    "sources": [
+      {
+        "图册": "1_原创版目录2027.pdf",
+        "PDF页码": 102,
+        "页内序号": 2,
+        "对象号": 3439,
+        "建议分类": "03_沙发与休闲组合"
+      }
+    ],
+    "sha256": "f0c4d3b58121143c05d575a09654ac6c02dedb583c9baa267309733e45425602"
+  }
+]
